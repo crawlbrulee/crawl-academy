@@ -72,7 +72,7 @@ const page = await crawlbrulee.scrape({
   url: productUrl,
   location: { country: 'de', locale: 'de-DE' },
   cache: { max_age: 0 },
-  extract: { cleaned_html: false, metadata: false, elements: PRODUCT_ELEMENTS },
+  extract: { markdown: false, metadata: false, elements: PRODUCT_ELEMENTS },
 })
 
 page.elements.name // "APPLE AirPods 4 mit Aktiver Geräuschunterdrückung, …"
@@ -106,7 +106,7 @@ a screenshot needs a real browser, but not a second request. add `screenshot` to
 
 ```ts
 extract: {
-  cleaned_html: false,
+  markdown: false,
   metadata: false,
   elements: PRODUCT_ELEMENTS,
   screenshot: { type: 'viewport', viewport: { width: 1440, height: 1000 } },

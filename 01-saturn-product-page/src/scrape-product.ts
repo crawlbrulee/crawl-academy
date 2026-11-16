@@ -35,7 +35,7 @@ const page = await crawlbrulee.scrape({
   cache: { max_age: 0 },
   extract: {
     // only the named values below: no copy of the whole page, no page metadata
-    cleaned_html: false,
+    markdown: false,
     metadata: false,
     elements: PRODUCT_ELEMENTS,
     // a screenshot of what a shopper sees first, in the same request
