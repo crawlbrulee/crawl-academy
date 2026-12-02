@@ -2,7 +2,7 @@
 
 hands-on web scraping lessons from [crawlbrulee](https://crawlbrulee.com). each lesson scrapes or crawls a real website and turns it into clean data you can use.
 
-every folder in this repo is one lesson: a few short TypeScript files you can run as they are, and a readme that walks through them step by step. each lesson has an article on the crawlbrulee blog that explains the important parts.
+every numbered folder in this repo is one lesson: a few short TypeScript files you can run as they are, and a readme that walks through them step by step. each lesson has an article on the crawlbrulee blog that explains the important parts. the folders without a number hold the full code of other posts on our blog.
 
 ## lessons
 
@@ -12,6 +12,12 @@ every folder in this repo is one lesson: a few short TypeScript files you can ru
 | 02 | [our blog as markdown](./02-crawlbrulee-blog-markdown) | up to 10 posts from the crawlbrulee blog, each as a markdown file | plain `fetch`, no dependencies | [how to scrape blog posts into markdown](https://crawlbrulee.com/blog/scrape-blog-posts-to-markdown) |
 
 more lessons are on the way.
+
+## code from the blog
+
+| folder | what you get | how it calls crawlbrulee | article |
+| --- | --- | --- | --- |
+| [find-all-urls-on-a-large-website](./find-all-urls-on-a-large-website) | every page of a large website, read one sitemap file per call, in `output/pages.txt` | the [js/ts sdk](https://www.npmjs.com/package/@crawlbrulee/sdk) | [how to find all urls on a large website with Node.js](https://crawlbrulee.com/blog/find-all-urls-on-a-large-website) |
 
 ## before you start
 
@@ -29,7 +35,7 @@ export CRAWLBRULEE_API_KEY=cwbl_…
 pnpm scrape
 ```
 
-each lesson writes its results into its own `output/` folder.
+each folder writes its results into its own `output/` folder.
 
 ## scrape with care
 

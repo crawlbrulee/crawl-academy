@@ -5,12 +5,14 @@ This file is auto-loaded by coding agents (Claude Code, Codex, Gemini CLI, and o
 ## what this repo is
 
 Hands-on web scraping lessons. Each numbered folder is one lesson that stands on its own:
-its own `package.json`, a few TypeScript files under `src/`, and a `README.md`. Start with
+its own `package.json`, a few TypeScript files under `src/`, and a `README.md`. A folder
+without a number holds the full code of a blog post, built the same way. Start with
 `README.md`.
 
 ## working in a lesson
 
-- Run it with `pnpm install` and `pnpm scrape`; check it with `pnpm typecheck`.
+- Run a lesson with `pnpm install` and `pnpm scrape` (a blog post folder names its own
+  commands in its readme); check it with `pnpm typecheck`.
 - Node.js 22.18+ runs the `.ts` files directly, so only erasable syntax: no enums, no
   namespaces, `import type` for types, and relative imports end in `.ts`.
 - Lessons share no code: each folder must keep working on its own.
